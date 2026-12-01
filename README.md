@@ -4,7 +4,7 @@
 
 <!-- 이 파일은 scripts/build_index.py가 자동으로 만듭니다. 직접 고치면 다음 갱신 때 덮어써집니다. -->
 
-**총 120문제** (SWEA 2 · 백준 1 · 프로그래머스 117)
+**총 121문제** (SWEA 2 · 백준 2 · 프로그래머스 117)
 
 아래 항목을 누르면 펼쳐집니다.
 
@@ -24,14 +24,15 @@
 </details>
 
 <details>
-<summary><b>백준</b> (1문제)</summary>
+<summary><b>백준</b> (2문제)</summary>
 
 <details>
-<summary>Bronze V (1)</summary>
+<summary>Bronze V (2)</summary>
 
 | 번호 | 문제 | 푼 날짜 |
 | --- | --- | --- |
 | 1000 | [A+B](https://github.com/Hiri-kor/algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/1000.%E2%80%85A%EF%BC%8BB) | 2026-11-23 |
+| 1001 | [A-B](https://github.com/Hiri-kor/algorithm/tree/main/%EB%B0%B1%EC%A4%80/Bronze/1001.%E2%80%85A%EF%BC%8DB) | 2026-12-01 |
 
 </details>
 
